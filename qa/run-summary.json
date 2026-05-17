@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "run_dir": "/Users/feiyang/Desktop/日常办公/hatch-pet-snowbell",
+  "spritesheet": "/Users/feiyang/Desktop/日常办公/hatch-pet-snowbell/final/spritesheet.webp",
+  "validation": "/Users/feiyang/Desktop/日常办公/hatch-pet-snowbell/final/validation.json",
+  "contact_sheet": "/Users/feiyang/Desktop/日常办公/hatch-pet-snowbell/qa/contact-sheet.png",
+  "review": "/Users/feiyang/Desktop/日常办公/hatch-pet-snowbell/qa/review.json",
+  "package": "/Users/feiyang/.codex/pets/snowbell"
+}
